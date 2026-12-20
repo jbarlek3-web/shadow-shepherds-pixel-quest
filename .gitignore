@@ -1,0 +1,6 @@
+# Godot
+.godot/
+*.translation
+# exports and local test output
+build/
+screenshots/
